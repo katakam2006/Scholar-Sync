@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ScholarSync</title>
+    <link rel="icon" type="image/png" href="scholarsync.png">
+</head>
+<body>
+    <h2>ScholarSync</h2>
+    <nav class="navbar">
+        <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#coding contests">Coding contests</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#assignments">Assignments</a></li>
+        </ul>
+    </nav>
+    <style>
+        .navbar {
+            display: flex;
+            background-color: skyblue;
+            padding: 15px 40px;
+        }
+        .navbar ul{
+            list-style: none;
+            display:flex;
+            gap: 25px;
+            padding:0;
+            margin:0;
+            margin-left:auto;
+        }
+        .navbar a{
+            text-decoration: none;
+            color:white;
+            font-weight: 500;
+        }
+    </style>
+</body>
+</html>
